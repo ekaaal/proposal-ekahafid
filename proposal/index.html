@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proposal Diri - [Namamu]</title>
+  <style>
+    :root {
+      --bg: #f4f4f4;
+      --text: #333;
+      --primary: #2a5298;
+      --secondary: #3a7bd5;
+      --card: #ffffff;
+    }
+
+    body.dark {
+      --bg: #1c1c1c;
+      --text: #f1f1f1;
+      --primary: #90cdf4;
+      --secondary: #63b3ed;
+      --card: #2b2b2b;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      transition: background 0.4s, color 0.4s;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--secondary), var(--primary));
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    nav {
+      background-color: var(--primary);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 30px;
+      padding: 10px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      transition: background 0.4s;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    #toggleMode {
+      background: white;
+      color: var(--primary);
+      border: none;
+      border-radius: 20px;
+      padding: 6px 14px;
+      cursor: pointer;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    #toggleMode:hover {
+      background: #ffd700;
+      color: #333;
+    }
+
+    section {
+      min-height: 100vh;
+      padding: 80px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.6s ease;
+    }
+
+    section.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    section:nth-child(even) {
+      background-color: var(--card);
+    }
+
+    h2 {
+      font-size: 2em;
+      color: var(--primary);
+      margin-bottom: 20px;
+    }
+
+    p {
+      max-width: 700px;
+      line-height: 1.8;
+    }
+
+    footer {
+      background-color: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 20px;
+      transition: background 0.4s;
+    }
+
+    .btn-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--secondary);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      padding: 10px 14px;
+      cursor: pointer;
+      font-size: 18px;
+      transition: 0.3s;
+      display: none;
+    }
+
+    .btn-top:hover {
+      background: #ffd700;
+      color: var(--primary);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Proposal Tentang Diri Saya</h1>
+    <p>oleh [Namamu]</p>
+  </header>
+
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#tujuan">Tujuan</a>
+    <a href="#hobi">Hobi</a>
+    <a href="#sekolah">Sekolah</a>
+    <a href="#kontak">Kontak</a>
+    <button id="toggleMode">🌙 Mode Gelap</button>
+  </nav>
+
+  <section id="tentang">
+    <h2>Tentang Saya</h2>
+    <p>Halo! Nama saya Eka Hafid, seorang pelajar yang memiliki minat besar di bidang desain dan teknologi. Saya suka menggabungkan kreativitas dengan logika untuk menciptakan sesuatu yang bermanfaat dan menarik.
+
+Dalam keseharian, saya senang belajar hal-hal baru, menggambar, serta mengembangkan ide-ide visual yang bisa menggambarkan karakter dan suasana. Saya juga percaya bahwa setiap proses pembelajaran, sekecil apa pun, bisa membawa saya selangkah lebih dekat menuju versi terbaik dari diri saya sendiri.</p>
+  </section>
+
+  <section id="tujuan">
+    <h2>Tujuan Hidup</h2>
+    <p>Tujuan saya adalah menjadi pribadi yang bermanfaat bagi orang lain, serta bisa berkarier di bidang yang saya sukai. Saya ingin terus berkembang dan menciptakan karya yang inspiratif.</p>
+  </section>
+
+  <section id="hobi">
+    <h2>Hobi dan Minat</h2>
+    <p>Saya memiliki hobi menggambar, berolahraga ringan di rumah, dan kadang membuat desain visual. Semua hobi ini membantu saya mengekspresikan ide dan menjaga semangat.</p>
+  </section>
+
+  <section id="sekolah">
+    <h2>Pendidikan</h2>
+    <p>Saat ini saya bersekolah di smk teuku umar semarang, jurusan rpl. Sekolah ini banyak membantu saya dalam memahami dasar-dasar teknologi dan pengembangan diri.</p>
+  </section>
+
+  <section id="kontak">
+    <h2>Kontak</h2>
+    <p>Jika ingin mengenal saya lebih jauh, silakan hubungi melalui:</p>
+    <p>Email: <strong>[ekahafid1708@email.com]</strong></p>
+    <p>wa: <strong>008232797010</strong></p>
+  </section>
+
+  <footer>
+    <p>© 2025 ekahafid — Semua hak dilindungi.</p>
+  </footer>
+
+  <button class="btn-top" id="btnTop">↑</button>
+
+  <!-- Hubungkan file JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
